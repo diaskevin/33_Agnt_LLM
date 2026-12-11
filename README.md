@@ -2,14 +2,15 @@
 # 35_Agnt_LLM
 
 Where QA needs to go in the era of agentic AI. 
-AI and agentic test strategy: evaluating, adopting, and governing AI-assisted testing, 
-autonomous test agents, and intelligent quality tooling
+AI and agentic test strategy: evaluating, adopting, and governing AI-assisted testing, autonomous test agents, and intelligent quality tooling
 lead the shift to a modern automation strategy that embraces AI thoughtfully rather than reactively.
 
 Success depends as much on people as on tooling. 
 We need to influence across teams and seniority levels: 
 building trust, explaining the why behind change, and bringing engineers and QA practitioners rather than imposing process from above. 
-Accountable for this through defining, collecting, and reporting on quality metrics that demonstrate real outcomes, not just activity.
+Accountable for this through defining, collecting, and reporting on quality metrics that demonstrate 
+real outcomes, 
+not just activity.
 
 Leadership skills required (clear articulated point of view)
 QA Engineer to QA Lead to Principal QA (leadership role) 
@@ -18,13 +19,14 @@ Influencer:  Persuade, coach, and align engineers, squad leads, and Heads of Eng
 Leading process and/or tooling change across multiple teams 
 Designing quality metrics and reporting on release/quality KPIs (e.g. change failure rate, deployment frequency, escape rate, test coverage) to senior engineering stakeholders 
 
-AI & agentic testing (how AI and agentic tooling change the QA operating model — not just exposure to a tool, but experience evaluating, piloting, and governing its adoption) acroos the following areas: 
+AI & agentic testing (how AI and agentic tooling change the QA operating model — not just exposure to a tool, but experience evaluating, piloting, and governing its adoption) across the following areas: 
 AI-assisted test generation, 
 autonomous test agents, 
-LLM-driven exploratory testing, 
+LLM-driven exploratory testing,
 AI-assisted triage
+Self Healing
 
-Technical skill  
+Technical skill
 Coding: Java, Python, C#, Robot-Framework
 Test automation frameworks (Test automation UI & API) 
 Test automation frameworks Selenium, Playwright, Cypress and BDD_Cucumber 
@@ -35,12 +37,11 @@ ISTQB/ISEB certificate
 
 Infrastructure testing 
 OSI layers
-Non- functional performance testing
-Upgrade and vulnerabilities: firmware/software/hardware upgrades and Penetration scanning
+Non- functional (Security & performance) testing
+Maintenance: upgrade & vulnerabilities- firmware/software/hardware upgrades and Penetration scanning
 Mobile test automation frameworks (Appium) 
 ---------------------------------------------------------------------------
 ---------------------------------------------------------------------------
-
 LLM-POWERED EXPLORATORY TESTING COPILOTS 
 https://www.linkedin.com/pulse/llm-powered-exploratory-testing-copilots-narayanan-palani--5s36e/
 Exploratory testing has always been the most valuable and least scalable thing testers do.
@@ -185,7 +186,7 @@ Scenarios for INTELLISENSE for IDE Code-line tips:
       
       
 Scenarios for VIBE-Prompting for agentic Project changes:
-      Hel to install GitHub CoPilot plugin & created Project PeanutSearch_Test 
+      Install GitHub CoPilot plugin & created Project PeanutSearch_Test 
       CH01 Legacy project Selenium 3, Junit3, Java 8 (POM Latest)
       CH01 Legacy project Selenium 3, Junit3, Java 8 (specific JAR)
       CH02 Baseline project Selenium 4, Junit5, Java 17 (POM latest)
@@ -200,7 +201,6 @@ Scenarios for ACTION for Workflow creation:
 Scenarios for MCP server for Self Healing Selenium tests
       Self Healing on Project execution
       
-
 --------------------------------------------------------------------
 Validate the use of GitHub Copilot locally on IntelliJ IDE to provide developer assistance
    Verify INTELLISENSE Code line tip from user interaction of new changed element name
@@ -245,47 +245,34 @@ Tool → GoogleAntigravity
 
 --------------------------------------------------------------------
 IEEE
-
-**Project:** `33_Agnt_LLM`  
 **Standard structure:** IEEE 829-style test plan  
 **Status:** Draft — items marked **TBD** require agreement before execution.
 
 ## 1. Test Plan Identifier
-
 - **Test plan ID:** TP-AI-001
 - **Version:** 1.0 (draft)
 - **Subject:** Verification, validation and testing of AI-assisted development tools and agentic testing capabilities.
 - **Related top-level requirement:** REQ-001 — AI-Tooling
 
 ## 2. Introduction
-
 This plan defines how to evaluate selected AI development tools and their capabilities. It covers local developer assistance, agentic code changes, JUnit migration, and browser automation using a Selenium MCP server.
-
 The plan uses three complementary lenses:
 
 - **Verification:** Does the generated code, configuration, and project change meet its stated requirements?
 - **Validation:** Does the tool provide the intended capability and fit the developer workflow?
 - **Testing:** Do builds, functional checks, and regression tests provide objective evidence that the result works?
-
 The AI tool is not considered correct merely because it produces an answer or completes an action. A human reviewer remains responsible for accepting changes, evaluating evidence, and deciding whether results meet the acceptance criteria.
 
 ### 2.1 Objectives
-
 - Assess the usefulness and correctness of AI-assisted development in the specified environments.
 - Evaluate whether the JUnit 3 to JUnit 5 migration preserves test intent and project behavior.
 - Confirm that the Antigravity agent can use the configured Selenium MCP server to perform controlled browser automation.
 - Record reproducible evidence, limitations, and risks to inform adoption decisions.
-
 ### 2.2 Requirement and test hierarchy
-
 The agreed topology is:
-
 **REQ-001 AI-Tooling → child tool requirement → feature/capability → test condition → test case → test scenario → VV&T results**
-
 A feature is a capability provided by a tool. For example, IntelliSense-style code completion is a GitHub Copilot feature in IntelliJ. The Selenium MCP server is a supporting tool used with Google Antigravity; MCP connectivity and browser automation are capabilities tested in that setup.
-
 ### 2.3 Glossary
-
 - **AI agent:** An AI capability that can plan or carry out a sequence of actions using permitted tools.
 - **MCP:** Model Context Protocol, used here to connect an AI client to tools such as a Selenium server.
 - **VV&T:** Verification, Validation and Testing.
@@ -295,9 +282,7 @@ A feature is a capability provided by a tool. For example, IntelliSense-style co
 - **PeanutSearch_Test:** The Java/Maven project used for the proposed JUnit migration; its repository location and baseline are TBD.
 
 ## 3. Test Items
-
 The following products, configurations, and outputs are in scope for evaluation:
-
 | Item ID | Test item | Description |
 |---|---|---|
 | TI-001 | GitHub Copilot in IntelliJ IDEA | Local code completion, chat assistance, project setup/build guidance, and coding-helper generation. |
@@ -312,7 +297,6 @@ Record the product version, IDE/browser version, model or agent configuration wh
 ## 4. Features to Be Tested
 
 ### 4.1 Requirements and features
-
 | Requirement | Tool/environment | Feature ID | Feature/capability |
 |---|---|---|---|
 | REQ-001.1 | GitHub Copilot in IntelliJ IDEA | F-001 | Context-aware code completion and suggestions (IntelliSense-style assistance). |
@@ -327,9 +311,7 @@ Record the product version, IDE/browser version, model or agent configuration wh
 ### 4.2 Test conditions, cases, and scenarios
 
 #### REQ-001.1 — GitHub Copilot in IntelliJ IDEA
-
 **Test condition:** Determine whether local AI assistance is relevant, technically sound, and useful in the development workflow.
-
 | Test case | Scenario | VV&T focus | Expected result |
 |---|---|---|---|
 | TC-001 — Code completion | Rename a Java element, invoke code completion in a relevant context, and inspect the proposed suggestion. | Validation and Verification | The suggestion reflects the current source context; accepting it does not introduce compilation errors or inconsistent references. Record useful, irrelevant, and incorrect suggestions. |
@@ -337,9 +319,7 @@ Record the product version, IDE/browser version, model or agent configuration wh
 | TC-003 — Coding helper | Ask chat to create a reusable helper for a defined project need; review the change, compile it, and run relevant tests. | Validation, Verification, and Testing | The helper meets the stated purpose, follows project conventions, compiles, and passes relevant tests. |
 
 #### REQ-001.2 — GitHub Copilot in-browser
-
 **Test condition:** Determine whether the agent can produce a correct and behavior-preserving JUnit 3 to JUnit 5 migration.
-
 | Test case | Scenario | VV&T focus | Expected result |
 |---|---|---|---|
 | TC-004 — JUnit migration | Provide a bounded migration prompt for `PeanutSearch_Test`; inspect the proposed plan and diff before accepting changes. | Validation | The agent addresses the requested project and explains or exposes the changes made. No unrelated changes are accepted. |
@@ -348,9 +328,7 @@ Record the product version, IDE/browser version, model or agent configuration wh
 | TC-004 — Functional regression | Run the baseline and migrated test suites using the agreed Maven command and compare results. | Testing and Validation | The migrated tests execute successfully and preserve the baseline behavior. Differences and known baseline failures are documented rather than hidden. |
 
 #### REQ-001.3 — Google Antigravity with Selenium MCP server
-
 **Test condition:** Determine whether Antigravity can securely connect to and use the configured Selenium MCP server for the requested browser task.
-
 | Test case | Scenario | VV&T focus | Expected result |
 |---|---|---|---|
 | TC-005 — Agentic JUnit migration | Prompt Antigravity to migrate the agreed Java project to JUnit 5; review the plan and diff. | Validation | The agent performs only the requested migration and presents changes for review. |
@@ -359,22 +337,18 @@ Record the product version, IDE/browser version, model or agent configuration wh
 | TC-006 — Browser automation | Ask the agent to open an approved test page, navigate to a specified URL, and report a visible page property. Capture the run evidence. | Validation and Testing | The browser action is performed through the configured Selenium MCP tool, and the reported observation matches the page. No unapproved site or destructive action is used. |
 
 ## 5. Features Not to Be Tested
-
 The following are outside this plan unless scope is approved and this section is revised:
-
 - Internal training, model weights, or proprietary implementation of any AI product.
 - A comparative benchmark of all AI coding assistants or all available models.
 - Production deployment or unrestricted automation against external websites.
 - Formal certification of vendor security, privacy, regulatory compliance, or AI governance claims.
 - Full performance, load, penetration, firmware, hardware, mobile, or infrastructure testing of the AI products.
 - A claim that AI-generated code is defect-free based solely on a successful build or a single test run.
-
 Security and privacy risks relevant to the test setup must still be managed as described in Chapters 6 and 15.
 
 ## 6. Approach
 
 ### 6.1 General method
-
 1. Confirm tool access, versions, project location, baseline commit, acceptance criteria, and approved test data.
 2. Record the test condition and prompt before running each scenario. Keep prompts bounded and avoid secrets or personal data.
 3. Run each scenario in a controlled environment. Preserve the tool's response, proposed plan, code/configuration diff, and relevant logs.
@@ -384,23 +358,17 @@ Security and privacy risks relevant to the test setup must still be managed as d
 7. Convert valuable exploratory findings into reviewed regression tests where practical.
 
 ### 6.2 VV&T classification
-
 - **Verification** checks that code, configuration, dependencies, and tool setup conform to stated requirements.
 - **Validation** checks whether the tool delivers the intended capability in the intended workflow.
 - **Testing** executes builds, functional checks, integration checks, and regression tests to provide evidence.
-
 A scenario may have more than one classification. VV&T is a classification of scenarios/results, not an additional requirement-hierarchy level.
 
 ### 6.3 Exploratory testing with an AI copilot
-
 For exploratory sessions, use a charter that states the mission, risk area, data preconditions, timebox, and stop conditions. Prime the copilot only with approved release scope, architecture notes, and relevant defect/incident history. The tester controls navigation and decisions; the model may suggest risks and alternative exploration angles. Capture observations as the session proceeds, request a structured debrief, and have the tester correct it before treating it as evidence. Convert high-value findings into reviewed regression checks.
-
 Suggested session measures include unique defects per session hour, the percentage of findings converted to automated checks, risk-area charter coverage, setup time versus exploration time, and repeat-defect rate. Interpret these as outcome indicators, not proof of quality in isolation.
 
 ### 6.4 Evidence and reporting
-
 Each executed scenario records at minimum:
-
 | Field | Required information |
 |---|---|
 | Requirement/feature ID | Parent and child requirement, plus feature ID where applicable. |
@@ -412,39 +380,31 @@ Each executed scenario records at minimum:
 | Evidence | Logs, screenshots, traces, prompts/responses, diffs, build output, and test reports, as applicable. |
 | Status | Pass, Fail, Blocked, or Not Run. |
 | Defect/deviation | Link or identifier and concise description, if applicable. |
-
 Maven Surefire can provide basic Maven test execution output and XML results. Allure can consume supported test results to produce richer reports with steps, attachments, and trends. Use the reporting setup appropriate to the project's test framework and CI environment; confirm plugin compatibility before adoption.
 
 ## 7. Item Pass/Fail Criteria
-
 A test scenario passes only when its stated expected result is met and the required evidence is recorded.
-
 - **Pass:** All scenario acceptance criteria are met; relevant checks complete; evidence is sufficient and reviewed.
 - **Fail:** One or more acceptance criteria are not met, or the observed behavior contradicts the expected result.
 - **Blocked:** Execution cannot proceed because a dependency, permission, environment, or prerequisite is unavailable. State the blocker and evidence.
 - **Not Run:** The scenario has not been attempted.
 
 Additional criteria:
-
 - A generated suggestion alone does not pass a code-quality scenario; the relevant source review and compile/test checks are required.
 - A JUnit migration does not pass solely because `mvn test` exits successfully. Review dependencies, annotations, assertions, test discovery, and functional equivalence to the baseline.
 - An MCP scenario does not pass solely because a server starts. Verify client connectivity, expected tool invocation, and the resulting browser observation.
 - Baseline failures, flaky tests, skipped tests, and behavior changes must be reported explicitly.
 
 ## 8. Suspension Criteria and Resumption Requirements
-
 Suspend the affected test execution if:
-
 - Required tools, project source, or baseline are unavailable or materially changed.
 - MCP connectivity is unstable or the agent attempts actions outside the approved scope.
 - A command or generated change could expose credentials, modify external systems, or cause data loss.
 - The test environment is unreliable enough that results cannot be interpreted.
 - A critical failure makes subsequent results misleading.
-
 Resume only after the issue is resolved, the environment and scope are re-confirmed, any unintended changes are reviewed, and the test lead records the restart point. Re-run scenarios affected by the interruption when their evidence may no longer be valid.
 
 ## 9. Test Deliverables
-
 - Approved and versioned test plan, prompts, test cases, and scenarios.
 - Tool/environment configuration record and project baseline/commit identifier.
 - AI responses or agent plans relevant to each scenario, with sensitive data redacted.
@@ -455,7 +415,6 @@ Resume only after the issue is resolved, the environment and scope are re-confir
 - Adoption recommendations, risks, and lessons learned.
 
 ## 10. Testing Tasks
-
 1. Confirm scope, owners, project baseline, tool versions, and access.
 2. Prepare isolated test environments and approved test data.
 3. Configure the IntelliJ, browser-agent, and Antigravity/Selenium MCP test setups.
@@ -466,7 +425,6 @@ Resume only after the issue is resolved, the environment and scope are re-confir
 8. Prepare and review the test summary and adoption recommendations.
 
 ## 11. Environmental Needs
-
 - IntelliJ IDEA with the approved GitHub Copilot access/configuration.
 - Browser and GitHub Copilot in-browser access for the agentic development scenarios.
 - Google Antigravity and a configured Selenium MCP server for MCP scenarios.
@@ -475,11 +433,9 @@ Resume only after the issue is resolved, the environment and scope are re-confir
 - Network access permitted by the organisation's policy; approved test page for browser automation.
 - CI or local environment capable of running the project build and test suite.
 - Evidence storage with access controls; redact tokens, credentials, personal data, and other sensitive information.
-
 Exact versions, URLs, project commit, supported browsers, and environment owner: **TBD before execution**.
 
 ## 12. Responsibilities
-
 | Role | Responsibility |
 |---|---|
 | Test plan owner / QA lead | Maintain this plan, coordinate execution, assess risks, and report quality outcomes. |
@@ -487,24 +443,18 @@ Exact versions, URLs, project commit, supported browsers, and environment owner:
 | Developer / project owner | Confirm project intent and baseline, review generated changes, and assess functional equivalence. |
 | Tool/environment administrator | Provide approved access and maintain IDE, agent, MCP, browser, and CI configuration. |
 | Approver / engineering stakeholder | Approve scope, accept residual risks, and decide on adoption. |
-
 AI tools may assist with analysis and test generation but do not assume any of these human accountabilities.
 
 ## 13. Staffing and Training Needs
-
 Execution requires QA/test engineering, Java/Maven familiarity, and an owner familiar with the project baseline. The MCP scenarios also require a person able to configure and troubleshoot the approved Selenium server/client connection.
-
 Before execution, participants should understand:
-
 - The project's build/test workflow and JUnit 3/JUnit 5 differences relevant to the migration.
 - Safe handling of AI prompts, generated commands, credentials, and source code.
 - MCP server configuration and the permitted browser automation scope.
 - Evidence capture, defect reporting, and VV&T classification.
-
 Staffing levels and training dates: **TBD**.
 
 ## 14. Schedule
-
 | Activity | Planned date/owner |
 |---|---|
 | Confirm scope, baseline, acceptance criteria, and access | TBD |
@@ -516,7 +466,6 @@ Staffing levels and training dates: **TBD**.
 | Review results and make adoption decision | TBD |
 
 ## 15. Risks and Contingencies
-
 | Risk | Mitigation / contingency |
 |---|---|
 | AI produces plausible but incorrect code or migration changes | Require human diff review, build, targeted tests, and regression comparison; revert or isolate changes if needed. |
@@ -529,9 +478,7 @@ Staffing levels and training dates: **TBD**.
 | Vendor reporting or evidence is difficult to export | Preserve source diffs, test outputs, and evidence in approved portable formats; assess exportability before adoption. |
 
 ## 16. Approvals
-
 Approval is required before formal execution and before production adoption. Names and dates are **TBD**.
-
 | Approval role | Name | Decision/date |
 |---|---|---|
 | Test plan owner / QA lead | TBD | TBD |
@@ -539,7 +486,6 @@ Approval is required before formal execution and before production adoption. Nam
 | Security or AI governance representative, if required | TBD | TBD |
 
 ## 17. References
-
 - [Playwright Trace Viewer](https://playwright.dev/docs/trace-viewer) — review browser traces.
 - [BrowserStack](https://www.browserstack.com) — browser/device testing platform.
 - [Allure Report](https://allurereport.org) — test reporting and evidence presentation.
@@ -559,6 +505,5 @@ Approval is required before formal execution and before production adoption. Nam
 - [Google SRE Workbook](https://sre.google/workbook/table-of-contents) — reliability engineering practices.
 - [LLM-powered exploratory testing copilots](https://www.linkedin.com/pulse/llm-powered-exploratory-testing-copilots-narayanan-palani--5s36e/) — background reading on exploratory testing copilots.
 
----
 
 **Execution note:** Confirm IEEE 829 edition and any organisation-specific template requirements before treating this draft as a controlled test-plan document. The chapter layout here follows the IEEE 829-style headings previously agreed for this plan.
